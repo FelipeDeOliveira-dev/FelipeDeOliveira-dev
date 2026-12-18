@@ -1,14 +1,9 @@
-# Olá! Eu sou Felipe Machado 👋
+# Olá, eu sou Felipe de Oliveira
 
-Desenvolvedor de software. 
-Atualmente estagiando no time de integração de softawares da **PGmais**, utilizando **SQL/T-SQL** e **ETL** para manipulação e integração de dados.  
-Entusiasta por tecnologia, sempre em busca de novos desafios e soluções criativas.
+Engenheiro de Dados & Software em Curitiba/PR. Construo pipelines, plataformas internas e agentes de IA que dão autonomia para a operação sem perder governança.
 
-## Minhas Tecnologias
-🐍 Python | 🐘 PL/SQL | 🗄️ ETL | Airflow | Polars
+- Plataforma DataOps com IA em produção, premiada no PGStars: 308 h/mês de trabalho manual devolvidas e ROI de 455%.
+- Minha IA Expert: orquestrador local de agentes de IA, produto instalável no Windows, com autorização antes de alterar, isolamento entre assuntos e leitor em quarentena.
+- Stack: Python · Polars · T-SQL · SQL Server · PostgreSQL · Apache Airflow · FastAPI · React · Docker · LLMs · MCP
 
-## Contato
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=0E76A8)](https://www.linkedin.com/in/felipe-de-oliveira-40208225b/)
-[![Gmail](https://img.shields.io/badge/Gmail-000?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:felipeoliveira16.info@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-000?style=for-the-badge&logo=instagram&logoColor=E4405F)](https://www.instagram.com/lipedeoliveira_?igsh=MzZhaHg3M2RyYTc%3D&utm_source=qr )
-
+LinkedIn: linkedin.com/in/felipe-mac-oliveira
